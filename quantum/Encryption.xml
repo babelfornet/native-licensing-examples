@@ -1,0 +1,5 @@
+<QuantumResourceEncryption SigningKeyFile="publisher.pem">
+  <Group Name="Maps" IssuerPublicKeyFile="escrow.pub" Compress="true">
+    <Resource Name="map.txt" />
+  </Group>
+</QuantumResourceEncryption>

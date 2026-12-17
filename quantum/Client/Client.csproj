@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Google.Protobuf" Version="3.29.2" />
+    <PackageReference Include="Grpc.Net.Client" Version="2.67.0" />
+    <PackageReference Include="System.Management" Version="10.0.0" />
+    <EmbeddedResource Include="notice.txt;map.txt;legacy.txt" LogicalName="%(Filename)%(Extension)" />
+    <EmbeddedResource Include="$(TrustDir)/publisher.pub" LogicalName="publisher.pub" />
+    <EmbeddedResource Include="$(TrustDir)/licensing.pub" LogicalName="licensing.pub" />
+  </ItemGroup>
+</Project>

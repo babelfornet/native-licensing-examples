@@ -13,6 +13,17 @@ Open an example:
 | C++ | [cpp/](cpp/) | Public C header and the native shared library |
 | Python | [python/](python/) | Standard-library `ctypes` and the native shared library |
 
+## Quantum resource licensing preview
+
+The [Quantum examples](quantum/README.md) target **Babel 12.4.2 Insider**. Use matching Insider builds of the SDK and Obfuscator. The 12.2.0 downloads below support the original examples only.
+
+| Start here | What you can try |
+|---|---|
+| [Offline walkthrough](quantum/README.md#run-offline) | Sign public resources, grant encrypted resources to a device and decrypt a .NET file using the native SDK from Python. |
+| [Online activation](quantum/README.md#activate-online) | Configure a test Licensing Service, activate a .NET client, refresh its resource grant and release its seat. |
+
+For the build settings in Babel Desktop and the CLI, see [Quantum resource protection](https://docs.babelfor.net/obfuscator/quantum-resources). The examples generate temporary credentials. Keep all issuer and device files outside this repository.
+
 ## Platform packages
 
 The release includes separate packages for these targets:

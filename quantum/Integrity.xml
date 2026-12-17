@@ -1,0 +1,5 @@
+<QuantumIntegrity SigningKeyFile="publisher.pem">
+  <Group Name="Notices" Compress="false">
+    <Resource Name="notice.txt" />
+  </Group>
+</QuantumIntegrity>
